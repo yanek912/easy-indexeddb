@@ -8,19 +8,19 @@ This lightweight library offers a hassle-free way to work with indexedDB API wit
 
 Using **npm**
 ```console
-npm install --save git+https://github.com/yyankowski/easy-indexeddb.git#v1.0.2
+npm install --save git+https://github.com/yanek912/easy-indexeddb.git#v1.0.2
 ```
 
 Using **yarn**
 
 ```console
-yarn add git+https://github.com/yyankowski/easy-indexeddb.git#v1.0.2
+yarn add git+https://github.com/yanek912/easy-indexeddb.git#v1.0.2
 ```
 
 Using **pnpm**
 
 ```console
-pnpm add git+https://github.com/yyankowski/easy-indexeddb.git#v1.0.2
+pnpm add git+https://github.com/yanek912/easy-indexeddb.git#v1.0.2
 ```
 
 **Import the library**
